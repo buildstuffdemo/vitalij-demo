@@ -1,0 +1,16 @@
+{
+    "modelAliases": {
+        "large": "github:openai/gpt-5",
+        "small": "github:openai/gpt-5-mini",
+        "tiny": "github:openai/gpt-5-nano",
+        "embeddings": "github:openai/text-embedding-3-small"
+    },
+    "embeddingsModels": {
+        "github:openai/text-embedding-3-small": {
+            "vectorSize": 1536
+        },
+        "ollama:nomic-embed-text": {
+            "vectorSize": 768
+        }
+    }
+}

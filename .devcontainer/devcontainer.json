@@ -1,0 +1,22 @@
+{
+	"name": "genaiscript-devcontainer",
+	"waitFor": "onCreateCommand",
+	"updateContentCommand": "npm install -g genaiscript && npm install",
+	"postStartCommand": "git pull --ff-only",
+	"customizations": {
+		"vscode": {
+			"settings": {
+				"workbench.startupEditor": "readme"
+			},
+			"extensions": [
+				"genaiscript.genaiscript-vscode",
+				"jGitHub.copilot-chat",
+				"GitHub.copilot",
+				"ms-azuretools.vscode-azure-mcp-server",
+				"GitHub.codespaces",
+				"ms-vscode.vscode-websearchforcopilot",
+				"megamanics.readme-preview-on-startup"
+			]
+		}
+	}
+}

@@ -1,0 +1,4 @@
+- Reduced API latency by 40% by optimizing database queries and adding caching
+- Led migration of 12 microservices to containerized deployments, improving CI/CD times
+- Mentored 4 junior engineers; 2 promoted and 1 received recognition for performance
+- Implemented A/B testing framework that increased feature adoption by 18%

@@ -1,0 +1,21 @@
+{
+  "name": "buildstuff-ai-agent-workshop",
+  "version": "1.0.0",
+  "description": "BuildStuff Conference Workshop - How to Build Your Own AI Agent with GenAIScript",
+  "scripts": {
+    "test": "echo \"Workshop materials - no tests configured\"",
+    "validate": "genaiscript validate **/*.genai.mts || echo 'GenAIScript validation - check requires GenAIScript CLI'"
+  },
+  "keywords": [
+    "genaiscript",
+    "ai",
+    "llm",
+    "workshop",
+    "buildstuff"
+  ],
+  "author": "BuildStuff Conference",
+  "license": "MIT",
+  "devDependencies": {
+    "typescript": "^5.3.0"
+  }
+}

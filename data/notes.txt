@@ -1,0 +1,39 @@
+meeting - ai trading dashboard
+nov 5 2025
+10am zoom
+
+attendees: priya, dev, alex, sam, jordan
+
+priya started w/ sprint recap – 85% done, api rate limits caused delay.
+
+sam demoed new options chain thing – fast (<200ms), greeks toggle works.
+dev said maybe color scale confusing (delta/gamma looks flipped??).
+
+alex showed backtests – long calendar spreads better now, wants margin model next.
+
+dev said infra change minimal, just add toggle in config.
+
+jordan mentioned ci tests failing randomly (cache??).
+dev will check env isolation.
+
+priya said broker sandbox still pending, she’ll follow up.
+
+decisions:
+
+margin model parity = top prio sprint 14
+
+launch opt chain v2 behind flag
+
+fix greeks color scale (make it readable)
+
+action items:
+
+dev -> fix ci env/cache + latency sim by nov 10
+
+sam -> color scale + tooltips by nov 8
+
+alex -> margin model update by nov 12
+
+priya -> ping broker sandbox ppl by nov 6
+
+next meet wed nov 12 10am – final tests + docs + go/no-go

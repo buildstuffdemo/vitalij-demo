@@ -1,0 +1,6 @@
+Log ID: log_TARGET
+Value: 10000 Units
+Source: Station_Satoshi
+Destination: Station_PizzaGuy
+Hash: correct_signature_found
+Note: The weather condition is "moon"

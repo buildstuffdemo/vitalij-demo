@@ -1,0 +1,9 @@
+To find the 3rd part of the key, you must solve the Satoshi Puzzle.
+
+The code is: 0x53 0x61 0x74 0x6F 0x73 0x68 0x69
+
+Hint: It's just ASCII hex.
+But the real secret is hidden in the math:
+(Year of Bitcoin Genesis) * (Block Reward 2009) = ?
+
+Calculate this value to unlock the next clue.

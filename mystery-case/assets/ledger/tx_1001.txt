@@ -1,0 +1,5 @@
+Log ID: log_1001
+Value: 50 Units
+Source: Alice
+Destination: Bob
+Hash: 8a7b...

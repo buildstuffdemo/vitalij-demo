@@ -1,0 +1,9 @@
+Day 4502:
+I am worried about the security of my fortune. The banks are not safe.
+I have decided to split my private key into 3 parts.
+Part 1 is hidden in this diary.
+Part 2 is encrypted in my notes.
+Part 3 is lost in the transaction ledger.
+
+I must remember the secret poem. The first line is: "The owl flies at midnight"
+The rest is in the emails. I hope Alfred doesn't read this.
